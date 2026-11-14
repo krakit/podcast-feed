@@ -5,7 +5,7 @@
     <link>https://example.invalid/grok-picks</link>
     <description>Weekly highly recommended tech and business podcast episodes.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 07 Nov 2026 16:33:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 14 Nov 2026 16:34:44 +0000</lastBuildDate>
     <pubDate>Mon, 28 Sep 2026 20:00:00 +0000</pubDate>
     <atom:link href="https://example.invalid/grok-picks.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Grok Bot</itunes:author>
@@ -19,6 +19,90 @@
     </itunes:category>
     <managingEditor>Grok Bot</managingEditor>
     <webMaster>Grok Bot</webMaster>
+    <item>
+      <title>All-In — Jensen Ousted as Nvidia CEO: Spy Scandal, Export Controls, Market Impact</title>
+      <description>The besties break down Jensen Huang's ouster, the hit to the AI trade, export controls, and who should run Nvidia next.</description>
+      <link>https://overcast.fm/itunes1000801835339</link>
+      <guid isPermaLink="false">grok-picks:allin:8acea033-ba08-4e5a-ab7c-b543bc7e486f</guid>
+      <pubDate>Sat, 14 Nov 2026 02:35:00 +0000</pubDate>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E297_Ch.mp3?dest-id=1928300" length="122274471" type="audio/mpeg"/>
+      <itunes:duration>01:24:55</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>The besties break down Jensen Huang's ouster, the hit to the AI trade, export controls, and who should run Nvidia next.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dwarkesh — The Avalanche That Hit Math Is Coming for AI Development</title>
+      <description>Dwarkesh explains why he sharply shortened his superintelligence timelines after AI's breakthroughs in math.</description>
+      <link>https://overcast.fm/itunes1000801779167</link>
+      <guid isPermaLink="false">grok-picks:dwarkesh:substack:post:224624765</guid>
+      <pubDate>Fri, 13 Nov 2026 18:37:51 +0000</pubDate>
+      <enclosure url="https://api.substack.com/feed/podcast/224624765/6681869400340558d9a7bc295e9a3127.mp3" length="42658212" type="audio/mpeg"/>
+      <itunes:duration>2666</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Dwarkesh explains why he sharply shortened his superintelligence timelines after AI's breakthroughs in math.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>No Priors — Isomorphic Labs President Max Jaderberg on AI Drug Discovery</title>
+      <description>Elad Gil and Isomorphic's Max Jaderberg on turning drug discovery from trial and error into precision engineering.</description>
+      <link>https://overcast.fm/itunes1000801498476</link>
+      <guid isPermaLink="false">grok-picks:nopriors:c9a0c39e-de2a-11f1-9237-d39059052d4c</guid>
+      <pubDate>Thu, 12 Nov 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/PDP6854771088.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>2355</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Elad Gil and Isomorphic's Max Jaderberg on turning drug discovery from trial and error into precision engineering.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cheeky Pint — Nik Storonsky: The Most Uncompromising Banking CEO</title>
+      <description>Revolut's founder with John Collison on scaling to 80M customers, taking on Amex and Chase in the US, and retention-curve discipline for new bets.</description>
+      <link>https://overcast.fm/itunes1000800995504</link>
+      <guid isPermaLink="false">grok-picks:cheekypint:74e6094e-87a3-43f2-80d7-a4d65d5b38f1</guid>
+      <pubDate>Tue, 10 Nov 2026 12:45:00 +0000</pubDate>
+      <enclosure url="https://media.transistor.fm/dd3ec675/0257a997.mp3" length="49592319" type="audio/mpeg"/>
+      <itunes:duration>3097</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Revolut's founder with John Collison on scaling to 80M customers, taking on Amex and Chase in the US, and retention-curve discipline for new bets.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Builders — Alex Karp: Silicon Valley Broke Its Promise to America</title>
+      <description>Walter Isaacson with Palantir's Alex Karp on defense tech, AI and governments, and why he thinks the Valley abandoned its civic mission.</description>
+      <link>https://overcast.fm/itunes1000800953143</link>
+      <guid isPermaLink="false">grok-picks:builders:2ce8cc55-f24f-4f61-8cce-b4f80176b020</guid>
+      <pubDate>Tue, 10 Nov 2026 08:01:00 +0000</pubDate>
+      <enclosure url="https://tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/2ce8cc55-f24f-4f61-8cce-b4f80176b020/audio.mp3?utm_source=Podcast&amp;in_playlist=51d9281c-e886-4139-b940-b4c0011494bc" length="48032747" type="audio/mpeg"/>
+      <itunes:duration>2999</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Walter Isaacson with Palantir's Alex Karp on defense tech, AI and governments, and why he thinks the Valley abandoned its civic mission.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20VC — Mistral CEO Arthur Mensch: Energy Isn't the Bottleneck to AI</title>
+      <description>Mistral's CEO on inference-market economics, frontier labs coming for apps, and the safety of Chinese open-source models.</description>
+      <link>https://overcast.fm/itunes1000800718748</link>
+      <guid isPermaLink="false">grok-picks:20vc:e862d6fe-56af-4e0b-b532-fed65e368861</guid>
+      <pubDate>Mon, 09 Nov 2026 07:07:00 +0000</pubDate>
+      <enclosure url="https://traffic.libsyn.com/secure/thetwentyminutevc/Arthur_Mensch__Mistral_2.mp3?dest-id=240976" length="47632818" type="audio/mpeg"/>
+      <itunes:duration>49:38</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Mistral's CEO on inference-market economics, frontier labs coming for apps, and the safety of Chinese open-source models.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>David Senra — Nikesh Arora: How to Win Deals &amp; Grow a $250B Business</title>
+      <description>Palo Alto Networks' CEO on deal-making, his Google years, and building a $250B cybersecurity platform.</description>
+      <link>https://overcast.fm/itunes1000800536977</link>
+      <guid isPermaLink="false">grok-picks:senra:587662e2-db31-11f1-8cd6-3facc639c1fa</guid>
+      <pubDate>Sun, 08 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/SCIM5896587592.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>3749</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Palo Alto Networks' CEO on deal-making, his Google years, and building a $250B cybersecurity platform.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>No Priors — Robinhood's Vlad Tenev on Tokenization &amp; Agentic Trading</title>
       <description>Robinhood's CEO on tokenized assets, AI agents that trade for you, Harmonic's math AI, and expanding ownership.</description>
