@@ -5,7 +5,7 @@
     <link>https://example.invalid/grok-picks</link>
     <description>Weekly highly recommended tech and business podcast episodes.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 14 Nov 2026 16:34:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 21 Nov 2026 16:32:50 +0000</lastBuildDate>
     <pubDate>Mon, 28 Sep 2026 20:00:00 +0000</pubDate>
     <atom:link href="https://example.invalid/grok-picks.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Grok Bot</itunes:author>
@@ -19,6 +19,90 @@
     </itunes:category>
     <managingEditor>Grok Bot</managingEditor>
     <webMaster>Grok Bot</webMaster>
+    <item>
+      <title>All-In — Anthropic Goes Public, Nvidia in Crisis, Markets Tank</title>
+      <description>The besties on Anthropic’s IPO and the bull/bear case, Chamath’s “10 AI megacorps” theory, a proposed open-source disclosure rule for Chinese models, and the state of Nvidia after Jensen.</description>
+      <link>https://overcast.fm/itunes1000803205753</link>
+      <guid isPermaLink="false">grok-picks:allin:87f8e24a-476f-4565-88fb-9e5ee7549ece</guid>
+      <pubDate>Fri, 20 Nov 2026 22:14:00 +0000</pubDate>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E298_Ch.mp3?dest-id=1928300" length="110426748" type="audio/mpeg"/>
+      <itunes:duration>01:16:41</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>The besties on Anthropic’s IPO and the bull/bear case, Chamath’s “10 AI megacorps” theory, a proposed open-source disclosure rule for Chinese models, and the state of Nvidia after Jensen.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>a16z Show — DHH: Why the Agent Era Needs a New Operating System</title>
+      <description>DHH with Martin Casado and Anish Acharya on Omarchy, an agent-first Linux distro, and why agents reopen the window for a new OS people actually want.</description>
+      <link>https://overcast.fm/itunes1000803152201</link>
+      <guid isPermaLink="false">grok-picks:a16z:030986db-8ba8-41c9-9fae-b42a34c5dc25</guid>
+      <pubDate>Fri, 20 Nov 2026 15:48:13 +0000</pubDate>
+      <enclosure url="https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/13bead27-85e5-4199-b0a3-a1bb43c05c4a/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&amp;awEpisodeId=13bead27-85e5-4199-b0a3-a1bb43c05c4a&amp;feed=JGE3yC0V" length="51285365" type="audio/mpeg"/>
+      <itunes:duration>00:53:25</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>DHH with Martin Casado and Anish Acharya on Omarchy, an agent-first Linux distro, and why agents reopen the window for a new OS people actually want.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>No Priors — Bob McGrew (Arda): Superintelligence Needs the Physical World</title>
+      <description>Former OpenAI Chief Research Officer (and early Palantir exec) Bob McGrew argues there is no hard takeoff without changes in the physical world, and explains what he is building at Arda.</description>
+      <link>https://overcast.fm/itunes1000802917059</link>
+      <guid isPermaLink="false">grok-picks:nopriors:8fd14988-e40e-11f1-99ee-ebfb28833f04</guid>
+      <pubDate>Thu, 19 Nov 2026 11:44:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/PDP6475704364.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>3597</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Former OpenAI Chief Research Officer (and early Palantir exec) Bob McGrew argues there is no hard takeoff without changes in the physical world, and explains what he is building at Arda.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>David Senra — Brian Armstrong (Coinbase): Divine Discontent, AI Agents &amp; the Future of Money</title>
+      <description>Coinbase CEO Brian Armstrong on rewiring his own habits, divine discontent, fulfillment over happiness, and where AI agents and crypto take money next.</description>
+      <link>https://overcast.fm/itunes1000802663099</link>
+      <guid isPermaLink="false">grok-picks:senra:f28f7d28-e306-11f1-9957-53a5863448de</guid>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/SCIM9016341232.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>3628</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Coinbase CEO Brian Armstrong on rewiring his own habits, divine discontent, fulfillment over happiness, and where AI agents and crypto take money next.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Masters of Scale — Amjad Masad: Replit’s $9B Perfect Storm</title>
+      <description>Replit went from flatlining at a few $M ARR to a $9B valuation; Amjad Masad, live with Bob Safian, on vibe coding, the AI storm, and “AI psychosis.”</description>
+      <link>https://overcast.fm/itunes1000802441907</link>
+      <guid isPermaLink="false">grok-picks:mastersofscale:gid://art19-episode-locator/V0/yZJszZJrwyjxHXdFsbcQQLJ5meJZRUxx0YADYOGLAzI</guid>
+      <pubDate>Tue, 17 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/75f9a05a-1e61-4494-96ca-4284be821059.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94" length="24406308" type="audio/mpeg"/>
+      <itunes:duration>00:25:25</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Replit went from flatlining at a few $M ARR to a $9B valuation; Amjad Masad, live with Bob Safian, on vibe coding, the AI storm, and “AI psychosis.”</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Builders — Palmer Luckey: “Steve Jobs Ruined Everything with the iPhone”</title>
+      <description>Walter Isaacson with Anduril/Oculus founder Palmer Luckey on defense tech, building hardware, and why he thinks the iPhone changed everything for the worse.</description>
+      <link>https://overcast.fm/itunes1000802426961</link>
+      <guid isPermaLink="false">grok-picks:builders:0660608e-1378-4134-9c86-b4ff011b0940</guid>
+      <pubDate>Tue, 17 Nov 2026 08:01:00 +0000</pubDate>
+      <enclosure url="https://tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/0660608e-1378-4134-9c86-b4ff011b0940/audio.mp3?utm_source=Podcast&amp;in_playlist=51d9281c-e886-4139-b940-b4c0011494bc" length="48072343" type="audio/mpeg"/>
+      <itunes:duration>3001</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Walter Isaacson with Anduril/Oculus founder Palmer Luckey on defense tech, building hardware, and why he thinks the iPhone changed everything for the worse.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dwarkesh — Paul Christiano – We Could Be 12 Months from AIs That Can Overthrow the Government</title>
+      <description>ARC head and RLHF inventor Paul Christiano on how fast AI could become capable of seizing power on the current trajectory, and what alignment and governance would need to do about it.</description>
+      <link>https://overcast.fm/itunes1000802319734</link>
+      <guid isPermaLink="false">grok-picks:dwarkesh:substack:post:225196123</guid>
+      <pubDate>Mon, 16 Nov 2026 17:46:28 GMT</pubDate>
+      <enclosure url="https://api.substack.com/feed/podcast/225196123/e31fdeb36d2d8a60f107c733c706a545.mp3" length="94807500" type="audio/mpeg"/>
+      <itunes:duration>5925</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>ARC head and RLHF inventor Paul Christiano on how fast AI could become capable of seizing power on the current trajectory, and what alignment and governance would need to do about it.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>All-In — Jensen Ousted as Nvidia CEO: Spy Scandal, Export Controls, Market Impact</title>
       <description>The besties break down Jensen Huang's ouster, the hit to the AI trade, export controls, and who should run Nvidia next.</description>
