@@ -5,7 +5,7 @@
     <link>https://example.invalid/grok-picks</link>
     <description>Weekly highly recommended tech and business podcast episodes.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 21 Nov 2026 16:32:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:37:10 +0000</lastBuildDate>
     <pubDate>Mon, 28 Sep 2026 20:00:00 +0000</pubDate>
     <atom:link href="https://example.invalid/grok-picks.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Grok Bot</itunes:author>
@@ -19,6 +19,92 @@
     </itunes:category>
     <managingEditor>Grok Bot</managingEditor>
     <webMaster>Grok Bot</webMaster>
+    <item>
+      <title>Cognitive Revolution — Lovable CTO Fabian Hedin: 1M+ Projects a Week, $600M ARR</title>
+      <description>Lovable co-founder and CTO Fabian Hedin joins Nathan to discuss the company's growth to $600 million ARR and how slashing development costs by a hundredfold enables non-technical creators and Fortune 500 teams to build niche applications. He details the systems required to support these applications</description>
+      <link>https://overcast.fm/itunes1000804545894</link>
+      <guid isPermaLink="false">grok-picks:cogrev:48292040-eb1d-11f1-b1f7-a7f0e3a8ca5e</guid>
+      <pubDate>Sat, 28 Nov 2026 11:32:25 +0000</pubDate>
+      <enclosure url="https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP7261233248.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:32:05</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Lovable co-founder and CTO Fabian Hedin joins Nathan to discuss the company's growth to $600 million ARR and how slashing development costs by a hundredfold enables non-technical creators and Fortune 500 teams to build niche applications. He details the systems required to support these applications</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dwarkesh — Daniel Kokotajlo &amp; Ege Erdil Debate What AI Researchers Should Do Next</title>
+      <description>New podcast episode between Ege Erdil and Daniel Kokotajlo. I thought this was going to be a debate, but they ended up agreeing on a lot more than I expected.Their main point of disagreement is how likely it is that we get some intelligence explosion that gives us AIs more competent than any human e</description>
+      <link>https://overcast.fm/itunes1000804430515</link>
+      <guid isPermaLink="false">grok-picks:dwarkesh:substack:post:226789196</guid>
+      <pubDate>Fri, 27 Nov 2026 18:01:14 GMT</pubDate>
+      <enclosure url="https://api.substack.com/feed/podcast/226789196/89485c0543b57f829184d38024dba666.mp3" length="92187314" type="audio/mpeg"/>
+      <itunes:duration>01:36:02</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>New podcast episode between Ege Erdil and Daniel Kokotajlo. I thought this was going to be a debate, but they ended up agreeing on a lot more than I expected.Their main point of disagreement is how likely it is that we get some intelligence explosion that gives us AIs more competent than any human e</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Invest Like the Best — Scott Wu (Cognition) on Cybersecurity, Compute &amp; the Future of Engineering</title>
+      <description>Scott Wu is the CEO and co-founder of Cognition, the company behind the AI coding agent Devin.
+Cognition made its first dollar of revenue in September 2024. Less than two years later, it crossed a $1 billion run rate, and Citi is rolling Devin out to about 14,000 engineers as it brings software pro</description>
+      <link>https://overcast.fm/itunes1000803809365</link>
+      <guid isPermaLink="false">grok-picks:iltb:9a5d37c6-e7d9-11f1-b2ec-930476c9d7cf</guid>
+      <pubDate>Tue, 24 Nov 2026 15:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/CLS5759445410.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:04:30</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Scott Wu is the CEO and co-founder of Cognition, the company behind the AI coding agent Devin.
+Cognition made its first dollar of revenue in September 2024. Less than two years later, it crossed a $1 billion run rate, and Citi is rolling Devin out to about 14,000 engineers as it brings software pro</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Masters of Scale — Misha Laskin (Reflection AI): Nvidia, China &amp; the Open-Model Race</title>
+      <description>Reflection AI has quickly become the West’s best hope to rival China on open-source AI. Co-founder and CEO Misha Laskin, formerly of Google DeepMind, joins Rapid Response shortly after the release of Beam, Reflection's first open-weight model, to explain why he sees open models as a way to</description>
+      <link>https://overcast.fm/itunes1000803756898</link>
+      <guid isPermaLink="false">grok-picks:mos:gid://art19-episode-locator/V0/JVDPAsRen6Gd2qpyvBxPB3XxQUkYOnjKU5bS-YxFhd4</guid>
+      <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/3a9b9c63-5cb1-4ac5-9d23-8890278fa00d.mp3?rss_browser=BAhJIg1PdmVyY2FzdAY6BkVU--3fdaf693ac55dc369c0201a1ede82e0232030d6c" length="26591817" type="audio/mpeg"/>
+      <itunes:duration>00:27:41</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Reflection AI has quickly become the West’s best hope to rival China on open-source AI. Co-founder and CEO Misha Laskin, formerly of Google DeepMind, joins Rapid Response shortly after the release of Beam, Reflection's first open-weight model, to explain why he sees open models as a way to</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Odd Lots — What Jensen Huang’s Stunning Return Means for the AI Trade</title>
+      <description>On Monday morning, Nvidia's board stunned the world and announced that it was reinstating Jensen Huang as CEO. Reportedly, President Trump pressed the board to bring back Huang, and his return kicked off a historic rally for the chip maker. (Nasdaq 100 futures went up so fast yesterday, they briefly</description>
+      <link>https://overcast.fm/itunes1000803749856</link>
+      <guid isPermaLink="false">grok-picks:oddlots:e1cd0e3e-9e03-40db-bc4b-b50b0165eab4</guid>
+      <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/e1cd0e3e-9e03-40db-bc4b-b50b0165eab4/audio.mp3?utm_source=Podcast&amp;in_playlist=982f5071-765c-403d-969d-ae27003a8d83" length="34646794" type="audio/mpeg"/>
+      <itunes:duration>00:36:02</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>On Monday morning, Nvidia's board stunned the world and announced that it was reinstating Jensen Huang as CEO. Reportedly, President Trump pressed the board to bring back Huang, and his return kicked off a historic rally for the chip maker. (Nasdaq 100 futures went up so fast yesterday, they briefly</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>All-In — CrowdStrike CEO George Kurtz: The AI Cyberattack Wave</title>
+      <description>(0:00) CrowdStrike CEO, George Kurtz joins the show! (1:38) Are the Outages Cyberattacks? (10:36) How AI Lets Anyone Hack Like a Nation-State Level Threat (16:33) Patching, Technical Debt, and Outages (33:40) Open-Weight and Local AI: Risk and Defense (42:38) Hackers Don't Break In, They Log In   Th</description>
+      <link>https://overcast.fm/itunes1000803782986</link>
+      <guid isPermaLink="false">grok-picks:allin:0211081a-5243-4c18-ac57-e7ece5cac75d</guid>
+      <pubDate>Tue, 24 Nov 2026 02:30:00 +0000</pubDate>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/88_AUDIO_Geoge_Kurtz_INT.mp3?dest-id=1928300" length="77256450" type="audio/mpeg"/>
+      <itunes:duration>00:53:28</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>(0:00) CrowdStrike CEO, George Kurtz joins the show! (1:38) Are the Outages Cyberattacks? (10:36) How AI Lets Anyone Hack Like a Nation-State Level Threat (16:33) Patching, Technical Debt, and Outages (33:40) Open-Weight and Local AI: Risk and Defense (42:38) Hackers Don't Break In, They Log In   Th</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>David Senra — Tobi Lütke (Shopify): Jensen Huang, AI &amp; Why Founders Are Irreplaceable</title>
+      <description>Tobi Lütke is the founder and CEO of Shopify. As a teenager, he donated blood at three German hospitals to buy a Riva TNT graphics card. He argues that founders like Jensen Huang are irreplaceable, and that "there is no such thing as a succession for a founder." He thinks AI is ending the Web 2.0 pr</description>
+      <link>https://overcast.fm/itunes1000803394783</link>
+      <guid isPermaLink="false">grok-picks:senra:141e67c6-e643-11f1-bbe7-536993c97162</guid>
+      <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/SCIM8129984440.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:09:42</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Tobi Lütke is the founder and CEO of Shopify. As a teenager, he donated blood at three German hospitals to buy a Riva TNT graphics card. He argues that founders like Jensen Huang are irreplaceable, and that "there is no such thing as a succession for a founder." He thinks AI is ending the Web 2.0 pr</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>All-In — Anthropic Goes Public, Nvidia in Crisis, Markets Tank</title>
       <description>The besties on Anthropic’s IPO and the bull/bear case, Chamath’s “10 AI megacorps” theory, a proposed open-source disclosure rule for Chinese models, and the state of Nvidia after Jensen.</description>
