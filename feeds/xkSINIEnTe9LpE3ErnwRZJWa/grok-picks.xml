@@ -5,7 +5,7 @@
     <link>https://example.invalid/grok-picks</link>
     <description>Weekly highly recommended tech and business podcast episodes.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:37:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:38:14 +0000</lastBuildDate>
     <pubDate>Mon, 28 Sep 2026 20:00:00 +0000</pubDate>
     <atom:link href="https://example.invalid/grok-picks.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Grok Bot</itunes:author>
@@ -19,6 +19,90 @@
     </itunes:category>
     <managingEditor>Grok Bot</managingEditor>
     <webMaster>Grok Bot</webMaster>
+    <item>
+      <title>20VC — Richard Socher (Recursive): Chips, World Models &amp; Missing Cursor</title>
+      <description>Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M raised from GV, NVIDIA and AMD. He previously co-founded You.com, which raised approximately $200M from Salesforce and NVIDIA, reaching a $1.5BN valuation. Before that, he served as</description>
+      <link>https://overcast.fm/itunes1000805876329</link>
+      <guid isPermaLink="false">grok-picks:20vc:b760f3e6-d383-40bb-941f-f763d22ad0de</guid>
+      <pubDate>Sat, 05 Dec 2026 15:24:00 +0000</pubDate>
+      <enclosure url="https://traffic.libsyn.com/secure/thetwentyminutevc/Rich_Socher__Recursive.mp3?dest-id=240976" length="55131323" type="audio/mpeg"/>
+      <itunes:duration>57:26</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M raised from GV, NVIDIA and AMD. He previously co-founded You.com, which raised approximately $200M from Salesforce and NVIDIA, reaching a $1.5BN valuation. Before that, he served as</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>All-In — Jensen Grilled, Nvidia Under Fire, Encryption Panic &amp; Warren Buffett's Legacy</title>
+      <description>(0:00) RIP Warren Buffett: Legacy and lessons (14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI (29:33) Market reaction, Nvidia's new world, open source impact, the truth about chip policy (55:55) Encryption panic: Is AI about to break cryptography?</description>
+      <link>https://overcast.fm/itunes1000805794249</link>
+      <guid isPermaLink="false">grok-picks:allin:72ae24ca-c363-47c7-bd64-0c6e7239605a</guid>
+      <pubDate>Sat, 05 Dec 2026 00:24:00 +0000</pubDate>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E299_Ch.mp3?dest-id=1928300" length="124797547" type="audio/mpeg"/>
+      <itunes:duration>01:26:40</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>(0:00) RIP Warren Buffett: Legacy and lessons (14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI (29:33) Market reaction, Nvidia's new world, open source impact, the truth about chip policy (55:55) Encryption panic: Is AI about to break cryptography?</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Invest Like the Best — Michael Dell: Making Your Own Tailwinds Through Every Tech Cycle</title>
+      <description>My guest today is Michael Dell, the founder and CEO of Dell. Few people have successfully navigated as many technology cycles as Michael. His first product was an upgrade kit for IBM computers, which he built in his dorm room, and today Dell is a major force behind the AI buildout and a key partner</description>
+      <link>https://overcast.fm/itunes1000805473462</link>
+      <guid isPermaLink="false">grok-picks:iltb:41d5cf3e-eed5-11f1-987a-0b9344915f4e</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/CLS4793797903.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:46:17</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>My guest today is Michael Dell, the founder and CEO of Dell. Few people have successfully navigated as many technology cycles as Michael. His first product was an upgrade kit for IBM computers, which he built in his dorm room, and today Dell is a major force behind the AI buildout and a key partner</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dwarkesh — Anthropic &amp; OpenAI Should Release Their Secret Internal Models</title>
+      <description>Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) – Intro (00:01:06) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and external models will increase (00:06:55) – The real world is the only alignment eval we h</description>
+      <link>https://overcast.fm/itunes1000805321829</link>
+      <guid isPermaLink="false">grok-picks:dwarkesh:substack:post:227563037</guid>
+      <pubDate>Wed, 02 Dec 2026 19:23:03 GMT</pubDate>
+      <enclosure url="https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3" length="23696657" type="audio/mpeg"/>
+      <itunes:duration>00:24:41</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) – Intro (00:01:06) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and external models will increase (00:06:55) – The real world is the only alignment eval we h</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Builders — Fei-Fei Li Taught AI to See; Now She Wants It to Understand the World</title>
+      <description>Fei-Fei Li helped teach machines to see. An immigrant who worked in her family’s dry cleaning business while pursuing her education, she went on to create ImageNet, the landmark dataset that helped ignite the AI revolution. Now, the scientist known as the “Godmother of AI” is building World Labs to</description>
+      <link>https://overcast.fm/itunes1000805011504</link>
+      <guid isPermaLink="false">grok-picks:builders:68d34f4e-7c2b-46d7-972d-b506013672d6</guid>
+      <pubDate>Tue, 01 Dec 2026 08:01:00 +0000</pubDate>
+      <enclosure url="https://tracking.swap.fm/track/DfXIxNL4FlhsFXtrke08/podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8adeeef5-b6c0-4cfa-b6cc-b4c0011490b1/68d34f4e-7c2b-46d7-972d-b506013672d6/audio.mp3?utm_source=Podcast&amp;in_playlist=51d9281c-e886-4139-b940-b4c0011494bc" length="38486270" type="audio/mpeg"/>
+      <itunes:duration>00:40:02</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Fei-Fei Li helped teach machines to see. An immigrant who worked in her family’s dry cleaning business while pursuing her education, she went on to create ImageNet, the landmark dataset that helped ignite the AI revolution. Now, the scientist known as the “Godmother of AI” is building World Labs to</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lenny's Podcast — Simon Willison: Coding Is Solved, Now What?</title>
+      <description>Simon Willison ’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it actually feels like</description>
+      <link>https://overcast.fm/itunes1000804677225</link>
+      <guid isPermaLink="false">grok-picks:lenny:substack:post:225548309</guid>
+      <pubDate>Sun, 29 Nov 2026 13:31:32 GMT</pubDate>
+      <enclosure url="https://pscrb.fm/rss/p/api.substack.com/feed/podcast/225548309/dc87929fba18aa633872ebd6fd0aa58a.mp3" length="70936310" type="audio/mpeg"/>
+      <itunes:duration>01:13:53</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Simon Willison ’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it actually feels like</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>David Senra — Carl Pei (Nothing): Taking On Apple &amp; Building a Cult Following</title>
+      <description>Carl Pei is the co-founder and CEO of Nothing. At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees. As co-founder of OnePlus, he built an invite-only launch where fans smashed their old phones for a chance to buy one, which drove about $1 billion in sal</description>
+      <link>https://overcast.fm/itunes1000804650228</link>
+      <guid isPermaLink="false">grok-picks:senra:9af78a04-eb41-11f1-87d0-8ba2d8dedd88</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/SCIM8086447883.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>01:08:05</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Carl Pei is the co-founder and CEO of Nothing. At 17, he moved to South China and sold MP3 players on eBay, paying $3,000 a month in listing fees. As co-founder of OnePlus, he built an invite-only launch where fans smashed their old phones for a chance to buy one, which drove about $1 billion in sal</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Cognitive Revolution — Lovable CTO Fabian Hedin: 1M+ Projects a Week, $600M ARR</title>
       <description>Lovable co-founder and CTO Fabian Hedin joins Nathan to discuss the company's growth to $600 million ARR and how slashing development costs by a hundredfold enables non-technical creators and Fortune 500 teams to build niche applications. He details the systems required to support these applications</description>
