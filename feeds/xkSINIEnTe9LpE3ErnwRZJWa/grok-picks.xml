@@ -5,7 +5,7 @@
     <link>https://example.invalid/grok-picks</link>
     <description>Weekly highly recommended tech and business podcast episodes.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:38:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:35:22 +0000</lastBuildDate>
     <pubDate>Mon, 28 Sep 2026 20:00:00 +0000</pubDate>
     <atom:link href="https://example.invalid/grok-picks.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Grok Bot</itunes:author>
@@ -19,6 +19,90 @@
     </itunes:category>
     <managingEditor>Grok Bot</managingEditor>
     <webMaster>Grok Bot</webMaster>
+    <item>
+      <title>a16z Show — Benedict Evans &amp; Steven Sinofsky: The Missing Layer Between AI Models and Real Work</title>
+      <description>AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built. Erik Torenberg sits down with Evans and Sinofsky following Evans’ new AI Questions presentation to discuss why AI adoption remains broad but shallow, whether foundation models becom</description>
+      <link>https://overcast.fm/itunes1000806947830</link>
+      <guid isPermaLink="false">grok-picks:a16z:63dbece7-ac17-413f-951a-0e3b9169aa17</guid>
+      <pubDate>Fri, 11 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/3f681b05-fa1c-4b6e-b466-bf3df5f73e35/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&amp;awEpisodeId=3f681b05-fa1c-4b6e-b466-bf3df5f73e35&amp;feed=JGE3yC0V" length="53927715" type="audio/mpeg"/>
+      <itunes:duration>00:56:10</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>AI models are improving quickly, but most people still use them only occasionally. Benedict Evans and Steven Sinofsky argue that the gap between those two facts may be where the next generation of companies gets built. Erik Torenberg sits down with Evans and Sinofsky following Evans’ new AI Questions presentation to discuss why AI adoption remains broad but shallow, whether foundation models becom</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Invest Like the Best — Ben &amp; Asher Spector (Flapping Airplanes): Teaching Models to Learn Like Humans</title>
+      <description>My guests today are Ben and Asher Spector, the brothers behind Flapping Airplanes. Back at MIT, Ben co-founded a student accelerator called Prod and bought his classmates dinner to talk them into starting companies. One of those was Cursor, and watching it grow into a generational company gave them both the confidence to take a big swing of their own. Now they run a 23-person lab betting against w</description>
+      <link>https://overcast.fm/itunes1000806775373</link>
+      <guid isPermaLink="false">grok-picks:iltb:e01de2ae-f45b-11f1-9cb4-ebfea97a7852</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/CLS9020335976.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>5654</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>My guests today are Ben and Asher Spector, the brothers behind Flapping Airplanes. Back at MIT, Ben co-founded a student accelerator called Prod and bought his classmates dinner to talk them into starting companies. One of those was Cursor, and watching it grow into a generational company gave them both the confidence to take a big swing of their own. Now they run a 23-person lab betting against w</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Odd Lots — The ‘Humongous’ Ramifications of the Jensen Huang Hearings</title>
+      <description>It seemed like just about everyone tuned in to hear Nvidia CEO Jensen Huang's Senate hearing last week. And after Nvidia's general counsel Tim Teter addressed lawmakers in a closed-door hearing, appearing to contradict his boss's own statements, it looks like the Nvidia story is far from over. Clearly, people on Capitol Hill have their eyes on the company, and as a result, closer scrutiny is being</description>
+      <link>https://overcast.fm/itunes1000806526715</link>
+      <guid isPermaLink="false">grok-picks:oddlots:d4ea4454-2a75-467b-b551-b51a017bc5e1</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/d4ea4454-2a75-467b-b551-b51a017bc5e1/audio.mp3?utm_source=Podcast&amp;in_playlist=982f5071-765c-403d-969d-ae27003a8d83" length="41460118" type="audio/mpeg"/>
+      <itunes:duration>2588</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>It seemed like just about everyone tuned in to hear Nvidia CEO Jensen Huang's Senate hearing last week. And after Nvidia's general counsel Tim Teter addressed lawmakers in a closed-door hearing, appearing to contradict his boss's own statements, it looks like the Nvidia story is far from over. Clearly, people on Capitol Hill have their eyes on the company, and as a result, closer scrutiny is being</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Knowledge Project — Ron Johnson: Building the Apple Store with Steve Jobs</title>
+      <description>Ron Johnson created the Apple Store with Steve Jobs. The first time they met, Steve showed Ron the entire Apple lineup. It only took a minute, there were only four products.&amp;nbsp; Ron had come from Target, where a store carried more than 100,000 items. “Is this it?” he asked.&amp;nbsp; Yet every Tuesday, Ron and Steve met in a warehouse near Cupertino to design a 6,000-square-foot store. I wanted to k</description>
+      <link>https://overcast.fm/itunes1000806365191</link>
+      <guid isPermaLink="false">grok-picks:knowledgeproject:5fd2e0de-f1e7-11f1-8b1f-9ba3752c9eed</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://pdst.fm/e/traffic.megaphone.fm/FSMI6992586694.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>4585</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Ron Johnson created the Apple Store with Steve Jobs. The first time they met, Steve showed Ron the entire Apple lineup. It only took a minute, there were only four products.&amp;nbsp; Ron had come from Target, where a store carried more than 100,000 items. “Is this it?” he asked.&amp;nbsp; Yet every Tuesday, Ron and Steve met in a warehouse near Cupertino to design a 6,000-square-foot store. I wanted to k</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>20VC — Steve Jurvetson: Why OpenAI May Not Survive &amp; the Elon Musk No One Sees</title>
+      <description>Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time. One of Elon Musk's closest friends and longtime confidants, he has served on SpaceX's board since 2009 and sat on Tesla's board from 2009 to 2020, witnessing their transformation from ambitious startups into global giants. AGENDA: 04:00 Why Controlling Superintelligent AI Is Impos</description>
+      <link>https://overcast.fm/itunes1000806126614</link>
+      <guid isPermaLink="false">grok-picks:20vc:7dd90dce-56f6-4135-b763-f3a78d2c9a18</guid>
+      <pubDate>Mon, 07 Dec 2026 16:17:00 +0000</pubDate>
+      <enclosure url="https://traffic.libsyn.com/secure/thetwentyminutevc/Steve_Jurveston__Future_Ventures.mp3?dest-id=240976" length="82913488" type="audio/mpeg"/>
+      <itunes:duration>01:26:23</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time. One of Elon Musk's closest friends and longtime confidants, he has served on SpaceX's board since 2009 and sat on Tesla's board from 2009 to 2020, witnessing their transformation from ambitious startups into global giants. AGENDA: 04:00 Why Controlling Superintelligent AI Is Impos</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Acquired — LEGO</title>
+      <description>The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the premier experiential platform for top-tier global IP like Star Wars, Formula 1 and Nike. And LEGO itself has become one of the world’s most i</description>
+      <link>https://overcast.fm/itunes1000806095592</link>
+      <guid isPermaLink="false">grok-picks:acquired:e64dae75-e910-4ac1-995d-d2766fcd27a2</guid>
+      <pubDate>Sun, 06 Dec 2026 19:09:48 -0800</pubDate>
+      <enclosure url="https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3" length="231787315" type="audio/mpeg"/>
+      <itunes:duration>14484</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the premier experiential platform for top-tier global IP like Star Wars, Formula 1 and Nike. And LEGO itself has become one of the world’s most i</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>a16z Show — Sam Altman: “We’re on the Eve of the Singularity”</title>
+      <description>Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting at human speed. Sam joins a16z co-founder Ben Horowitz and Erik Torenberg to discuss why rapidly improving math capabilities have changed his thinking about cryptography a</description>
+      <link>https://overcast.fm/itunes1000805992589</link>
+      <guid isPermaLink="false">grok-picks:a16z:78f3f524-150e-4c2a-8300-c4d32ee780dd</guid>
+      <pubDate>Sun, 6 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/c52b544f-0d10-4a4a-833f-109c0fe7fc7b/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&amp;awEpisodeId=c52b544f-0d10-4a4a-833f-109c0fe7fc7b&amp;feed=JGE3yC0V" length="44679532" type="audio/mpeg"/>
+      <itunes:duration>00:46:32</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Are we ready for AI to compress 1,000 years of invention into a year? Sam Altman says we’re on the eve of the singularity, and the strangest part may be the mismatch between machines working at machine speed and society adapting at human speed. Sam joins a16z co-founder Ben Horowitz and Erik Torenberg to discuss why rapidly improving math capabilities have changed his thinking about cryptography a</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>20VC — Richard Socher (Recursive): Chips, World Models &amp; Missing Cursor</title>
       <description>Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M raised from GV, NVIDIA and AMD. He previously co-founded You.com, which raised approximately $200M from Salesforce and NVIDIA, reaching a $1.5BN valuation. Before that, he served as</description>
