@@ -5,7 +5,7 @@
     <link>https://example.invalid/grok-picks</link>
     <description>Weekly highly recommended tech and business podcast episodes.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:30:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:40:50 +0000</lastBuildDate>
     <pubDate>Mon, 28 Sep 2026 20:00:00 +0000</pubDate>
     <atom:link href="https://example.invalid/grok-picks.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Grok Bot</itunes:author>
@@ -19,6 +19,90 @@
     </itunes:category>
     <managingEditor>Grok Bot</managingEditor>
     <webMaster>Grok Bot</webMaster>
+    <item>
+      <title>Masters of Scale — From layoffs to Canva’s AI “holy grail”: Melanie Perkins on refounding</title>
+      <description>What do you do when the hardest year in your company's history is also the year you find what you've been chasing for years? Canva co-founder and CEO Melanie Perkins just led a big round of layoffs, and this week announced a major new AI product that, she says, came together at this moment through happenstance...</description>
+      <link>https://overcast.fm/itunes1000809220334</link>
+      <guid isPermaLink="false">grok-picks:masters-of-scale:gid://art19-episode-locator/V0/-t2JHDFmn-ITKqlMn1JS1MaSZ4sFRXl5paCBTTUaexs</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/tracking.swap.fm/track/7G0M4p2bOLP0mP50O3CD/rss.art19.com/episodes/5e48638b-d970-4b43-aba5-fbab824a7c60.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94" length="23473423" type="audio/mpeg"/>
+      <itunes:duration>00:24:27</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>What do you do when the hardest year in your company's history is also the year you find what you've been chasing for years? Canva co-founder and CEO Melanie Perkins just led a big round of layoffs, and this week announced a major new AI product that, she says, came together at this moment through happenstance...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Business Breakdowns — Nubank: Coming to America - [Business Breakdowns, EP.250]</title>
+      <description>Today we are breaking down Nubank with its founder and CEO, David Vélez. Nubank is the largest digital bank in Latin America, with 143 million customers across Brazil, Mexico and Colombia, and 65 percent of Brazilian adults now bank with it. This is Patrick O'Shaughnessy's conversation with David, which first ran...</description>
+      <link>https://overcast.fm/itunes1000809214493</link>
+      <guid isPermaLink="false">grok-picks:business-breakdowns:1d636ee8-ff35-11f1-8108-ff944d22a021</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/CLS7560741365.mp3" length="66726186" type="audio/mpeg"/>
+      <itunes:duration>4151</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Today we are breaking down Nubank with its founder and CEO, David Vélez. Nubank is the largest digital bank in Latin America, with 143 million customers across Brazil, Mexico and Colombia, and 65 percent of Brazilian adults now bank with it. This is Patrick O'Shaughnessy's conversation with David, which first ran...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>All-In — Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source</title>
+      <description>(0:00) Hugging Face CEO, Clément Delangue joins Jason! (1:16) Open Source vs. Frontier Models (8:20) Inside the OpenAI Hugging Face Hack &amp; Guardrails That Backfire (21:15) NVIDIA's Hugging Face Deal &amp; Open Source Driving Down Frontier AI Prices (28:50) US vs. China in AI, Building vs. Renting AI &amp; Protecting Your...</description>
+      <link>https://overcast.fm/itunes1000809182331</link>
+      <guid isPermaLink="false">grok-picks:all-in:51387285-5a73-4972-886b-9e527dc71192</guid>
+      <pubDate>Thu, 24 Dec 2026 04:08:00 +0000</pubDate>
+      <enclosure url="https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300" length="78467829" type="audio/mpeg"/>
+      <itunes:duration>53:47</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>(0:00) Hugging Face CEO, Clément Delangue joins Jason! (1:16) Open Source vs. Frontier Models (8:20) Inside the OpenAI Hugging Face Hack &amp; Guardrails That Backfire (21:15) NVIDIA's Hugging Face Deal &amp; Open Source Driving Down Frontier AI Prices (28:50) US vs. China in AI, Building vs. Renting AI &amp; Protecting Your...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dwarkesh Podcast — Sergey Levine – Will we unlock general-purpose robotics in 2027?</title>
+      <description>Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world’s leading experts on RL. I pushed him on whether the big labs are just going to eat robotics. AIs are getting...</description>
+      <link>https://overcast.fm/itunes1000808901254</link>
+      <guid isPermaLink="false">grok-picks:dwarkesh:substack:post:230458923</guid>
+      <pubDate>Tue, 22 Dec 2026 17:17:06 GMT</pubDate>
+      <enclosure url="https://api.substack.com/feed/podcast/230458923/0ecfe437405b853df27db74ebbda5dbe.mp3" length="67931889" type="audio/mpeg"/>
+      <itunes:duration>4246</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Sergey Levine is a co-founder of Physical Intelligence and a professor at UC Berkeley. He did some of the foundational work on deep reinforcement learning, and is widely regarded as one of the world’s leading experts on RL. I pushed him on whether the big labs are just going to eat robotics. AIs are getting...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>No Priors — A Conversation with Jensen Huang: Rebuilding Trust Through Action</title>
+      <description>NVIDIA’s next chapter could reshape not just AI, but America’s economy, national security, and the future of the company itself. In this special episode of No Priors, Sarah Guo and Gavin Baker are joined by Jensen Huang, Founder, President and CEO of NVIDIA to speak about his return to leadership, NVIDIA’s next...</description>
+      <link>https://overcast.fm/itunes1000808847691</link>
+      <guid isPermaLink="false">grok-picks:no-priors:48a0b2ba-fd90-11f1-bf7a-432fe7120438</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/PDP9010028082.mp3" length="47180462" type="audio/mpeg"/>
+      <itunes:duration>2356</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>NVIDIA’s next chapter could reshape not just AI, but America’s economy, national security, and the future of the company itself. In this special episode of No Priors, Sarah Guo and Gavin Baker are joined by Jensen Huang, Founder, President and CEO of NVIDIA to speak about his return to leadership, NVIDIA’s next...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lex Fridman Podcast — #507 – Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming</title>
+      <description>Boris Cherny is the creator &amp; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc....</description>
+      <link>https://overcast.fm/itunes1000808571920</link>
+      <guid isPermaLink="false">grok-picks:lex-fridman:https://lexfridman.com/?p=7849</guid>
+      <pubDate>Sun, 20 Dec 2026 22:41:25 +0000</pubDate>
+      <enclosure url="https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3" length="115784705" type="audio/mpeg"/>
+      <itunes:duration>2:40:26</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Boris Cherny is the creator &amp; lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc....</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The a16z Show — The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji</title>
+      <description>The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier Head of Research Tim Roughgarden and Research Partner Scott Duke Kominers to examine what the data says about how companies adopt AI, why some organizations capture more value than others, and where...</description>
+      <link>https://overcast.fm/itunes1000808552788</link>
+      <guid isPermaLink="false">grok-picks:a16z:595c6e58-3270-4b52-b124-05c912de98be</guid>
+      <pubDate>Sun, 20 Dec 2026 19:23:43 +0000</pubDate>
+      <enclosure url="https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7c28b01a-7997-40a4-ac31-f96d3c27507e/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&amp;awEpisodeId=7c28b01a-7997-40a4-ac31-f96d3c27507e&amp;feed=JGE3yC0V" length="76129707" type="audio/mpeg"/>
+      <itunes:duration>01:19:18</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>The path to AGI runs through the enterprise, argues OpenAI Chief Economist Ronnie Chatterji. He joins a16z Frontier Head of Research Tim Roughgarden and Research Partner Scott Duke Kominers to examine what the data says about how companies adopt AI, why some organizations capture more value than others, and where...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Odd Lots — What a Major Compute Buyer Is Seeing in the Market Right Now</title>
       <description>Let's say you want to train a model. Or let's say you need some access to GPUs. You know that there are all these clouds out there selling access, but figuring out how to rent capacity from them might be difficult. Modal is a startup that allows anyone to register an account and immediately get acce</description>
