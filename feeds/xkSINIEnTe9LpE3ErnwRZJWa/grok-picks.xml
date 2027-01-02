@@ -5,7 +5,7 @@
     <link>https://example.invalid/grok-picks</link>
     <description>Weekly highly recommended tech and business podcast episodes.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:40:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 16:36:48 +0000</lastBuildDate>
     <pubDate>Mon, 28 Sep 2026 20:00:00 +0000</pubDate>
     <atom:link href="https://example.invalid/grok-picks.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Grok Bot</itunes:author>
@@ -19,6 +19,90 @@
     </itunes:category>
     <managingEditor>Grok Bot</managingEditor>
     <webMaster>Grok Bot</webMaster>
+    <item>
+      <title>Business Breakdowns — Opendoor: New Rails for Real Estate - [Business Breakdowns, EP.252]</title>
+      <description>Today we are breaking down Opendoor with its CEO, Kaz Nejatian. Opendoor is an online platform for buying and selling homes, and it is best known for making cash offers to people who want to sell fast. We last had Kaz on the show in May, and today Opendoor is launching a new product called Rails. Ka...</description>
+      <link>https://overcast.fm/itunes1000810456697</link>
+      <guid isPermaLink="false">grok-picks:business-breakdowns:2dcea32e-05f2-11f2-a1b2-9fbfa801acc0</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/CLS9214614109.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>3815</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Today we are breaking down Opendoor with its CEO, Kaz Nejatian. Opendoor is an online platform for buying and selling homes, and it is best known for making cash offers to people who want to sell fast. We last had Kaz on the show in May, and today Opendoor is launching a new product called Rails. Ka...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lex Fridman Podcast — #508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying &amp; Privacy</title>
+      <description>Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker’s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure. Thank you for listening ❤ Check out o...</description>
+      <link>https://overcast.fm/itunes1000810350073</link>
+      <guid isPermaLink="false">grok-picks:lex-fridman:https://lexfridman.com/?p=7858</guid>
+      <pubDate>Thu, 31 Dec 2026 23:31:18 +0000</pubDate>
+      <enclosure url="https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_bruce_schneier.mp3" length="121047457" type="audio/mpeg"/>
+      <itunes:duration>2:47:45</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker’s Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure. Thank you for listening ❤ Check out o...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Cognitive Revolution — AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an Agent Wedding, the New Math, a Token Tax</title>
+      <description>In highlights from AI in the AM's final live show of 2026, Nathan Labenz and Prakash Narayanan examine METR's two new reports on Anthropic, including a test of whether monitoring would catch an AI agent launching an unmonitored copy of itself, and debate how much say people will keep once AI systems...</description>
+      <link>https://overcast.fm/itunes1000810143872</link>
+      <guid isPermaLink="false">grok-picks:cognitive-revolution:f4b4f82e-046e-11f2-b3a0-9b8159a7a702</guid>
+      <pubDate>Wed, 30 Dec 2026 16:48:19 +0000</pubDate>
+      <enclosure url="https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP1873244543.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>7356</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>In highlights from AI in the AM's final live show of 2026, Nathan Labenz and Prakash Narayanan examine METR's two new reports on Anthropic, including a test of whether monitoring would catch an AI agent launching an unmonitored copy of itself, and debate how much say people will keep once AI systems...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>David Senra — How to Build Products People Love | Jason Fried, 37signals</title>
+      <description>Jason Fried is the co-founder and CEO of 37signals, the company behind Basecamp and HEY, and this is Jason's second conversation on the show. Jason explains why every product should pass the Fisher-Price test, why the original sketch is usually the best version, and how cutting Rework from 40,000 wo...</description>
+      <link>https://overcast.fm/itunes1000810089453</link>
+      <guid isPermaLink="false">grok-picks:david-senra:1bf91f6c-0412-11f2-b000-1300590a6e65</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/SCIM3253363858.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>4266</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Jason Fried is the co-founder and CEO of 37signals, the company behind Basecamp and HEY, and this is Jason's second conversation on the show. Jason explains why every product should pass the Fisher-Price test, why the original sketch is usually the best version, and how cutting Rework from 40,000 wo...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Invest Like the Best — Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]</title>
+      <description>Max Levchin is the CEO of Affirm, which he founded to build a more honest financial product. A bank executive warned him it wouldn't work, but 15 years later, Affirm has issued about $200 billion in loans and still hasn't charged a late fee. He got the idea from his credit score, which was still suf...</description>
+      <link>https://overcast.fm/itunes1000809957394</link>
+      <guid isPermaLink="false">grok-picks:invest-like-the-best:a440bd1c-0322-11f2-adeb-6f901846dd1b</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/CLS5739266872.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>4392</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Max Levchin is the CEO of Affirm, which he founded to build a more honest financial product. A bank executive warned him it wouldn't work, but 15 years later, Affirm has issued about $200 billion in loans and still hasn't charged a late fee. He got the idea from his credit score, which was still suf...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>MD MEETS — Sequoia’s Michael Moritz on the End of the AI Gold Rush</title>
+      <description>He bet on Google before it became a global giant. Now legendary Silicon Valley investor Michael Moritz warns of an overheated AI market and a difficult year ahead for startups. In MD MEETS, he talks about the future of AI, Donald Trump, Europe's technological decline — and why, as the son of Jewish...</description>
+      <link>https://overcast.fm/itunes1000809612708</link>
+      <guid isPermaLink="false">grok-picks:md-meets:6b30e89d70827df211227afa</guid>
+      <pubDate>Sun, 27 Dec 2026 12:45:00 GMT</pubDate>
+      <enclosure url="https://sphinx.acast.com/p/open/s/68d932ff2552b72c20bac667/e/6b30e89d70827df211227afa/media.mp3" length="148878394" type="audio/mpeg"/>
+      <itunes:duration>1:22:27</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>He bet on Google before it became a global giant. Now legendary Silicon Valley investor Michael Moritz warns of an overheated AI market and a difficult year ahead for startups. In MD MEETS, he talks about the future of AI, Donald Trump, Europe's technological decline — and why, as the son of Jewish...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>David Senra — How to Compete &amp; Win in the Age of AI | Bret Taylor, Sierra</title>
+      <description>Bret Taylor is the co-founder and CEO of Sierra, which builds AI agents that talk directly to a company's customers, and the chairman of OpenAI. Sierra works with half the Fortune 50, and its agents are originating billions of dollars in home loans. Bret explains why he has never met a pessimistic e...</description>
+      <link>https://overcast.fm/itunes1000809592628</link>
+      <guid isPermaLink="false">grok-picks:david-senra:31a18f84-01a6-11f2-b1ed-97b796f98a79</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://traffic.megaphone.fm/SCIM7244482943.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>4166</itunes:duration>
+      <itunes:author>Grok Bot</itunes:author>
+      <itunes:summary>Bret Taylor is the co-founder and CEO of Sierra, which builds AI agents that talk directly to a company's customers, and the chairman of OpenAI. Sierra works with half the Fortune 50, and its agents are originating billions of dollars in home loans. Bret explains why he has never met a pessimistic e...</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Masters of Scale — From layoffs to Canva’s AI “holy grail”: Melanie Perkins on refounding</title>
       <description>What do you do when the hardest year in your company's history is also the year you find what you've been chasing for years? Canva co-founder and CEO Melanie Perkins just led a big round of layoffs, and this week announced a major new AI product that, she says, came together at this moment through happenstance...</description>
